@@ -1,0 +1,36 @@
+апр 06 01:08:35 mephi-2026.domain.local systemd[1]: Starting nginx.service - The nginx HTTP and reverse proxy server...
+апр 06 01:08:35 mephi-2026.domain.local nginx[5004]: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+апр 06 01:08:35 mephi-2026.domain.local nginx[5004]: nginx: configuration file /etc/nginx/nginx.conf test is successful
+апр 06 01:08:35 mephi-2026.domain.local systemd[1]: Started nginx.service - The nginx HTTP and reverse proxy server.
+апр 06 01:34:37 mephi-2026.domain.local systemd[1]: Reloading nginx.service - The nginx HTTP and reverse proxy server...
+апр 06 01:34:37 mephi-2026.domain.local nginx[6370]: nginx: [emerg] no "events" section in configuration
+апр 06 01:34:37 mephi-2026.domain.local systemd[1]: nginx.service: Control process exited, code=exited, status=1/FAILURE
+апр 06 01:34:37 mephi-2026.domain.local systemd[1]: Reload failed for nginx.service - The nginx HTTP and reverse proxy server.
+апр 06 01:34:56 mephi-2026.domain.local systemd[1]: Stopping nginx.service - The nginx HTTP and reverse proxy server...
+апр 06 01:34:56 mephi-2026.domain.local systemd[1]: nginx.service: Deactivated successfully.
+апр 06 01:34:56 mephi-2026.domain.local systemd[1]: Stopped nginx.service - The nginx HTTP and reverse proxy server.
+апр 06 01:34:56 mephi-2026.domain.local systemd[1]: Starting nginx.service - The nginx HTTP and reverse proxy server...
+апр 06 01:34:56 mephi-2026.domain.local nginx[6418]: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+апр 06 01:34:56 mephi-2026.domain.local nginx[6418]: nginx: [emerg] no "events" section in configuration
+апр 06 01:34:56 mephi-2026.domain.local nginx[6418]: nginx: configuration file /etc/nginx/nginx.conf test failed
+апр 06 01:34:56 mephi-2026.domain.local systemd[1]: nginx.service: Control process exited, code=exited, status=1/FAILURE
+апр 06 01:34:56 mephi-2026.domain.local systemd[1]: nginx.service: Failed with result 'exit-code'.
+апр 06 01:34:56 mephi-2026.domain.local systemd[1]: Failed to start nginx.service - The nginx HTTP and reverse proxy server.
+апр 06 01:37:02 mephi-2026.domain.local systemd[1]: Starting nginx.service - The nginx HTTP and reverse proxy server...
+апр 06 01:37:02 mephi-2026.domain.local nginx[6595]: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+апр 06 01:37:02 mephi-2026.domain.local nginx[6595]: nginx: [emerg] no "events" section in configuration
+апр 06 01:37:02 mephi-2026.domain.local nginx[6595]: nginx: configuration file /etc/nginx/nginx.conf test failed
+апр 06 01:37:02 mephi-2026.domain.local systemd[1]: nginx.service: Control process exited, code=exited, status=1/FAILURE
+апр 06 01:37:02 mephi-2026.domain.local systemd[1]: nginx.service: Failed with result 'exit-code'.
+апр 06 01:37:02 mephi-2026.domain.local systemd[1]: Failed to start nginx.service - The nginx HTTP and reverse proxy server.
+апр 06 01:37:19 mephi-2026.domain.local systemd[1]: Starting nginx.service - The nginx HTTP and reverse proxy server...
+апр 06 01:37:19 mephi-2026.domain.local nginx[6648]: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+апр 06 01:37:19 mephi-2026.domain.local nginx[6648]: nginx: [emerg] no "events" section in configuration
+апр 06 01:37:19 mephi-2026.domain.local nginx[6648]: nginx: configuration file /etc/nginx/nginx.conf test failed
+апр 06 01:37:19 mephi-2026.domain.local systemd[1]: nginx.service: Control process exited, code=exited, status=1/FAILURE
+апр 06 01:37:19 mephi-2026.domain.local systemd[1]: nginx.service: Failed with result 'exit-code'.
+апр 06 01:37:19 mephi-2026.domain.local systemd[1]: Failed to start nginx.service - The nginx HTTP and reverse proxy server.
+апр 06 01:38:22 mephi-2026.domain.local systemd[1]: Starting nginx.service - The nginx HTTP and reverse proxy server...
+апр 06 01:38:22 mephi-2026.domain.local nginx[6707]: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+апр 06 01:38:22 mephi-2026.domain.local nginx[6707]: nginx: configuration file /etc/nginx/nginx.conf test is successful
+апр 06 01:38:22 mephi-2026.domain.local systemd[1]: Started nginx.service - The nginx HTTP and reverse proxy server.
